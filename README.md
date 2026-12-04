@@ -30,8 +30,8 @@ El trabajo combina preparación de datos, análisis exploratorio, segmentación 
 1. Clonar el repositorio:
 
    ```bash
-   git clone <URL_DEL_REPOSITORIO>
-   cd <CARPETA_DEL_REPOSITORIO>
+   git clone [URL_DEL_REPOSITORIO](https://github.com/MonicaFernandezM/Sephora_Recommender.git)
+   cd Sephora_Recommender
    ```
 
 2. Crear un entorno e instalar dependencias:
